@@ -21,15 +21,7 @@ Short, crisp reference for every skill in this repository: what it does, when it
 
 ---
 
-## 3. `verification-before-completion`
-* **What it does:** The Iron Law: forbids the agent from claiming a bug is fixed or tests pass without executing the fresh test/build command and verifying an `exit 0`. Prevents untested claims.
-* **When to use:** Automatic before PRs/commits, or when finalizing any code change.
-* **Chat prompt:**
-  > `"Verify all tests and builds pass before claiming done."`
-
----
-
-## 4. `brainstorm`
+## 3. `brainstorm`
 * **What it does:** Forces the agent to align with you on the problem, root cause, and proposed fix in 1–2 quick questions *before* touching code.
 * **When to use:** Non-trivial features or bug fixes where you want to agree on the approach first.
 * **Chat prompt:**
@@ -37,7 +29,7 @@ Short, crisp reference for every skill in this repository: what it does, when it
 
 ---
 
-## 5. `build-with-me`
+## 4. `build-with-me`
 * **What it does:** Interactive pair-programming mentor. Makes only one approved file edit at a time, explaining each step and waiting for your approval.
 * **When to use:** Learning a new codebase area or building sensitive components step-by-step.
 * **Chat prompt:**
@@ -45,7 +37,7 @@ Short, crisp reference for every skill in this repository: what it does, when it
 
 ---
 
-## 6. `debug-bug`
+## 5. `debug-bug`
 * **What it does:** A structured scientific debugging loop for tough bugs. Focuses on building a reproducible feedback loop and testing hypotheses before editing code.
 * **When to use:** Intermittent bugs, tricky exceptions, or performance regressions.
 * **Chat prompt:**
@@ -53,7 +45,7 @@ Short, crisp reference for every skill in this repository: what it does, when it
 
 ---
 
-## 7. `spec-driven-implementation`
+## 6. `spec-driven-implementation`
 * **What it does:** Drives a spec-first workflow by drafting `PRODUCT.md` and `TECH.md` before implementation, keeping documentation in sync with code.
 * **When to use:** Large or architecture-heavy features.
 * **Chat prompt:**
@@ -61,7 +53,7 @@ Short, crisp reference for every skill in this repository: what it does, when it
 
 ---
 
-## 8. `feature-audit`
+## 7. `feature-audit`
 * **What it does:** Audits already-merged or legacy code against business requirements and edge cases using code inspection and real evidence.
 * **When to use:** Reviewing inherited code or verifying whether a shipped feature is completely sound.
 * **Chat prompt:**
@@ -69,7 +61,7 @@ Short, crisp reference for every skill in this repository: what it does, when it
 
 ---
 
-## 9. `skill-gap-discovery`
+## 8. `skill-gap-discovery`
 * **What it does:** Identifies when you repeatedly hit a complex domain that lacks a dedicated skill (e.g. AWS CDK, Kubernetes, Playwright, Tailwind). It spots the recurring gap and recommends installable skills to handle it reliably.
 * **When to use:** When you notice the agent repeatedly having to solve the same external tool or framework problems from scratch.
 * **Chat prompt:**
@@ -77,7 +69,7 @@ Short, crisp reference for every skill in this repository: what it does, when it
 
 ---
 
-## 10. `find-skills`
+## 9. `find-skills`
 * **What it does:** Discovers and searches installable agent skills from the open ecosystem when you want new capabilities or automated workflows.
 * **When to use:** Whenever you ask *"How do I do X with an agent skill?"* or *"Find a skill for X"*.
 * **Chat prompt:**
