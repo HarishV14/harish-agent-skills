@@ -74,3 +74,11 @@ Short, crisp reference for every skill in this repository: what it does, when it
 * **When to use:** Whenever you ask *"How do I do X with an agent skill?"* or *"Find a skill for X"*.
 * **Chat prompt:**
   > `"Find a skill for Docker deployment automation."` or `"Is there an agent skill for GraphQL schema testing?"`
+
+---
+
+## 10. `pr-review`
+* **What it does:** Reviews a PR, branch, or diff with a severity-grouped first draft (without posting), then drafts and posts or edits inline GitHub comments one by one after explicit confirmation.
+* **When to use:** Reviewing any GitHub PR, branch, or diff before commenting.
+* **Chat prompt:**
+  > `"Use pr-review to review PR #123."` or `"Review this PR: <URL>"`

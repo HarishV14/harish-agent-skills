@@ -17,6 +17,7 @@ harish-agent-skills/
 └── skills/
     ├── fermion-rca/                    # Fermion production RCA workflow (CW, SFU, Sentry, DB)
     ├── pr-walkthrough/                 # Interactive PR learning (Problem -> Cause -> Fix)
+    ├── pr-review/                      # Review PRs/diffs with first draft & confirmed inline comments
     ├── brainstorm/                     # Align on problem & solution before writing code
     ├── build-with-me/                  # Interactive 1-step-at-a-time pair programmer
     ├── debug-bug/                      # Systematic debugging loop for hard bugs & regressions
@@ -82,4 +83,4 @@ You can invoke skills in any of the three agents:
 
 For a concise summary of what each skill does, when it triggers, and chat command examples, see:
 
-👉 **[SKILLS.md](./SKILLS.md)** (Full catalog of all 9 skills).
+👉 **[SKILLS.md](./SKILLS.md)** (Full catalog of all 10 skills).
